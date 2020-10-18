@@ -13,4 +13,4 @@ $ docker tag jonasbn/github-action-spellcheck:TAGNAME
 $ docker push jonasbn/github-action-spellcheck:TAGNAME
 ```
 
-`Latest` is always build automatically from master. Remember to logout between switching repositories.
+`Latest` is not built automatically from master at this time.

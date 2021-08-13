@@ -37,7 +37,7 @@ Additional supported by `aspell` are:
 - `fo`
 - `fr`
 - `ga`
-- `gl`-minimos
+- `gl-minimos`
 - `gu`
 - `he`
 - `hi`
@@ -59,8 +59,8 @@ Additional supported by `aspell` are:
 - `or`
 - `pa`
 - `pl`
-- `pt`-br
-- `pt`-pt
+- `pt-br`
+- `pt-pt`
 - `ro`
 - `ru`
 - `sk`

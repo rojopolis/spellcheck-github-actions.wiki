@@ -11,5 +11,7 @@ INPUT_SOURCE_FILES="README.md CHANGELOG.md" INPUT_TASK_NAME=Markdown sh entrypoi
 ### Testing Using Docker
 
 ```bash
-docker run -e INPUT_SOURCE_FILES="README.md CHANGELOG.md" -e INPUT_TASK_NAME=Markdown -it -v $PWD:/tmp jonasbn/github-action-spellcheck
+docker run -e INPUT_SOURCE_FILES="README.md CHANGELOG.md" \
+           -e INPUT_TASK_NAME=Markdown -it -v $PWD:/tmp \
+           jonasbn/github-action-spellcheck:latest
 ```

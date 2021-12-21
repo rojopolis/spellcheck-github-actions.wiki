@@ -1,18 +1,18 @@
 # Pushing the Docker image to DockerHub
 
-Login/authenticate
+## Login/Authenticate
 
 ```bash
 cat DOCKERHUB_ACCESS_TOKEN | docker login -u jonasbn --password-stdin
 ```
 
-Tag
+## Tag
 
 ```bash
 docker tag jonasbn/github-action-spellcheck jonasbn/github-action-spellcheck:TAGNAME
 ```
 
-Push
+## Push
 
 ```
 docker push jonasbn/github-action-spellcheck:TAGNAME
@@ -23,6 +23,8 @@ docker push jonasbn/github-action-spellcheck:TAGNAME
 ```bash
 docker push jonasbn/github-action-spellcheck:latest
 ```
+
+## Inspect
 
 You can check DockerHub using `hub-tool`
 

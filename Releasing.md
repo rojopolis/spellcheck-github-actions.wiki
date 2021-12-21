@@ -1,21 +1,27 @@
 # Pushing the Docker image to DockerHub
 
+Login/authenticate
+
 ```bash
-# login
-$ cat DOCKERHUB_ACCESS_TOKEN | docker login -u jonasbn --password-stdin
+cat DOCKERHUB_ACCESS_TOKEN | docker login -u jonasbn --password-stdin
+```
 
-# Tag 
-$ docker tag jonasbn/github-action-spellcheck jonasbn/github-action-spellcheck:TAGNAME
+Tag
 
-# Push
-$ docker push jonasbn/github-action-spellcheck:TAGNAME
+```bash
+docker tag jonasbn/github-action-spellcheck jonasbn/github-action-spellcheck:TAGNAME
+```
+
+Push
+
+```
+docker push jonasbn/github-action-spellcheck:TAGNAME
 ```
 
 `latest` is not built automatically at this time, so remember to tag and push `latest` also.
 
-```
-# Push
-$ docker push jonasbn/github-action-spellcheck:latest
+```bash
+docker push jonasbn/github-action-spellcheck:latest
 ```
 
 You can check DockerHub using `hub-tool`

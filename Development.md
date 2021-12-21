@@ -3,13 +3,13 @@ The primary notes on development of this repository is included in the README. T
 # Building the Docker image for DockerHub
 
 ```bash
-docker build -t github-action-spellcheck:latest .
+docker build -t jonasbn/github-action-spellcheck:latest .
 ```
 
 With release 0.15.0 a multi-stage build was introduced, so it is possible to specify what languages should be supported by `aspell`.
 
 ```bash
-docker build -t github-action-spellcheck:latest --build-arg SPELLCHECK_LANGS="en,fr,hr" .
+docker build -t jonasbn/github-action-spellcheck:latest --build-arg SPELLCHECK_LANGS="en,fr,hr" .
 ```
 
 The idea is to separate the action core image from the language layer. The defaults are still:

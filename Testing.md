@@ -24,7 +24,7 @@ Push the new built Docker image to DockerHub:
 
 ```bash
 docker push jonasbn/github-action-spellcheck:latest
-``
+```
 
 Change the version in: `action.yml` to `jonasbn/github-action-spellcheck:latest`
 

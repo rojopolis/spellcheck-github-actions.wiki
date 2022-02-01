@@ -28,5 +28,15 @@ docker push jonasbn/github-action-spellcheck:latest
 
 Change the version in: `action.yml` to `jonasbn/github-action-spellcheck:latest`
 
-Run the actions.
+Run the actions, either via the UI or the CLI:
+
+```bash
+gh workflow run "Spellcheck Action"
+```
+
+Check the outcome:
+
+```bash
+gh run list --workflow=spelling_action.yml
+```
 

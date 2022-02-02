@@ -12,12 +12,12 @@ With release 0.15.0 a multi-stage build was introduced, so it is possible to spe
 docker build -t jonasbn/github-action-spellcheck:latest --build-arg SPELLCHECK_LANGS="en,fr,hr" .
 ```
 
-The idea is to separate the action core image from the language layer. The defaults are still:
+The idea is to separate the action core image from the language layer. The default languages are:
 
 - `en`
 - `de`
 
-Additional supported by `aspell` are:
+Additional languages supported by `aspell` are:
 
 - `am`
 - `ar`

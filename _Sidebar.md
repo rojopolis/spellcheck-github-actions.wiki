@@ -1,0 +1,1 @@
+* [GitHub Marketplace](https://github.com/marketplace/actions/github-spellcheck-action)

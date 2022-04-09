@@ -21,7 +21,6 @@ The life-cycle of the action can be divided into two sections:
 
 Currently the focus is on the beta versions, where releases, might be frequent, irregular and unpredictable. During the beta the idea is to have each release live for 365 days (a year), no matter how many releases are made. 
 
-![spellcheck releases as of 20220315 for proposal for sunset policy](https://user-images.githubusercontent.com/75423/162568715-e497d119-6a17-469f-9c47-046a75739c68.svg)
 ![spellcheck releases as of 20220409 for proposal for sunset policy](https://user-images.githubusercontent.com/75423/162569572-4b01506e-0bda-469e-9d0a-b20987c76956.svg)
 
 

@@ -24,3 +24,5 @@ Currently the focus is on the beta versions, where releases, might be frequent, 
 ![spellcheck releases as of 20220315 for proposal for sunset policy](https://user-images.githubusercontent.com/75423/162568715-e497d119-6a17-469f-9c47-046a75739c68.svg)
 
 When the beta is _over_ the release schedule and sunset policy is expected to change. Releases will be less frequent and the requirement for availability will point to keeping release around will extend beyond the 365 days. So release announcement should communicate, the availability for earlier releases. Major releases could also be kept around for much longer if required and for supporting the users, even when backwards compatibility cannot be supported.
+
+The figure outlines that all Docker images prior to version 0.13.0 should be removed from Docker image repository at DockerHub.

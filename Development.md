@@ -6,7 +6,7 @@ The primary notes on development of this repository is included in the README. T
 docker build -t jonasbn/github-action-spellcheck:latest .
 ```
 
-When building on Apple silicon (M1), this additional parameter has to be specified. 
+When building on Apple silicon (M1), this additional parameter `--platform` has to be specified and set to `linux/amd64` 
 
 ```bash
 docker build --platform linux/amd64 -t jonasbn/github-action-spellcheck:latest .

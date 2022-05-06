@@ -1,3 +1,11 @@
+# Check List
+
+Make sure:
+
+- [ ] The examples in `README.md` reflect the version to be released
+- [ ] The version pointed to in `action.yml` reflect the version to be released
+- [ ] The Docker image is build as `linux/amd64` (see [Development](https://github.com/rojopolis/spellcheck-github-actions/wiki/Development#building-the-docker-image-for-dockerhub))
+
 # Pushing the Docker image to DockerHub
 
 ## Login/Authenticate

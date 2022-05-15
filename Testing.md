@@ -5,7 +5,7 @@
 ### Testing in local shell
 
 ```bash
-INPUT_SOURCE_FILES="README.md CHANGELOG.md" INPUT_TASK_NAME=Markdown sh entrypoint.sh
+INPUT_SOURCE_FILES="README.md CHANGELOG.md" INPUT_TASK_NAME=Markdown bash entrypoint.sh
 ```
 
 ### Testing Using Docker

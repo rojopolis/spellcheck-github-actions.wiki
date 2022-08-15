@@ -28,4 +28,45 @@ Canonical versions (`vX`) are expected to be available forever or as long as a r
 
 Announcements will primarily be made in the [Discussion section](https://github.com/rojopolis/spellcheck-github-actions/discussions) of the repository.
 
-[![Gant diagram displaying versions and sunset dates](https://mermaid.ink/img/pako:eNqN1ctq4zAUBuBXEV7NQFys47t3ZTKXTaE0zEAhG8U-aU0VO9hyIJS--8hxT6Qk1jDGC8X5_KPLsfTulW2FXuG9iEapdcP0pWolka2GpkfFHltZl0e2bTu22qOU5SuWb-xnrX4NG3ZfqrptprcqofBH2-2EYuxZX_7Dg79cTv_1eILssUO2bMs37NgT7tu-Vm13ZL97nNgTShQ9suCO3wX6d3FqLBgEPPeD2IdwwXh1bWHeRnM2JBtNFgI_AJ_P2ohsbKzOzYy1hrUZaqlobNPUKbyJjGciE526YGES3-iEdHLWXN_ZvE5Jp0ZPQ5vTGensU3M_0LcjOyed25pzl-ZzGuY1D8bwYmoQBz0vDs6Jc5vz3MGBONgcXJ0JiYeGR85Z5BHxyPDY56HNXVVyfxC1FBt5W_wxpcYmNbtKtXhCPLngjqriKfH0zMeycg0xI57ZPHSsPc-Jm8Ufy9BRWECLD4HNwZEOtPhAiw9jaUHk5Jw4t7hjZoBqBcCk_6MzQOlg0uG0Sc1yKi0ITXrkB7mTc-Ln9Ni5V2gFxOE_OBUuRKYzunBTB6eKhNjw1LldAFUkJIZnerQ2l_q86BX7ovdKNX4FX1kxPbp8QbfDqX35NX0TTdvUpZDsD3a9ftJf9uIw7ljjNnS4OkDsQG_h7VAfWXWlT8D3MWDtqVfc4dordLPCrRikWnvr5kPTYT-ecd-r8dTyiq2QPS48Mah2dWxKr1DdgISWtXjpxO5TffwFzSDSUg)](https://mermaid.live/edit#pako:eNqN1ctq4zAUBuBXEV7NQFys47t3ZTKXTaE0zEAhG8U-aU0VO9hyIJS--8hxT6Qk1jDGC8X5_KPLsfTulW2FXuG9iEapdcP0pWolka2GpkfFHltZl0e2bTu22qOU5SuWb-xnrX4NG3ZfqrptprcqofBH2-2EYuxZX_7Dg79cTv_1eILssUO2bMs37NgT7tu-Vm13ZL97nNgTShQ9suCO3wX6d3FqLBgEPPeD2IdwwXh1bWHeRnM2JBtNFgI_AJ_P2ohsbKzOzYy1hrUZaqlobNPUKbyJjGciE526YGES3-iEdHLWXN_ZvE5Jp0ZPQ5vTGensU3M_0LcjOyed25pzl-ZzGuY1D8bwYmoQBz0vDs6Jc5vz3MGBONgcXJ0JiYeGR85Z5BHxyPDY56HNXVVyfxC1FBt5W_wxpcYmNbtKtXhCPLngjqriKfH0zMeycg0xI57ZPHSsPc-Jm8Ufy9BRWECLD4HNwZEOtPhAiw9jaUHk5Jw4t7hjZoBqBcCk_6MzQOlg0uG0Sc1yKi0ITXrkB7mTc-Ln9Ni5V2gFxOE_OBUuRKYzunBTB6eKhNjw1LldAFUkJIZnerQ2l_q86BX7ovdKNX4FX1kxPbp8QbfDqX35NX0TTdvUpZDsD3a9ftJf9uIw7ljjNnS4OkDsQG_h7VAfWXWlT8D3MWDtqVfc4dordLPCrRikWnvr5kPTYT-ecd-r8dTyiq2QPS48Mah2dWxKr1DdgISWtXjpxO5TffwFzSDSUg)
+```mermaid
+gantt
+    title Sunset Policy for Spellcheck GitHub Action
+    dateFormat  YYYY-MM-DD
+    section Pre Docker Repository Use
+    Release 0.1.0   :0.1.0, 2019-05-23, 1d
+    Release 0.2.0   :0.1.0, 2019-05-24, 1d
+    Release 0.3.0   :0.4.0, 2020-02-14, 1d
+    Release 0.4.0   :0.5.0, 2020-05-28, 1d
+    section Prebuilt Docker Sunsetted
+    Release 0.5.0   :0.5.0, 2020-06-05, 365d
+    Release 0.6.0   :0.6.0, 2020-10-18, 365d
+    Release 0.7.0   :0.7.0, 2020-12-14, 365d
+    Release 0.8.0   :0.8.0, 2021-01-08, 365d
+    Release 0.9.0   :0.9.0, 2021-01-11, 365d
+    Release 0.9.1   :0.9.0, 2021-01-12, 365d
+    Release 0.10.0  :0.10.0, 2021-02-06, 365d
+    Release 0.11.0  :0.11.0, 2021-02-19, 365d
+    Release 0.12.0  :0.12.0, 2021-02-22, 365d
+    Release 0.13.0  :0.13.0, 2021-04-14, 365d
+    Release 0.14.0  :0.14.0, 2021-05-13, 365d
+    Release 0.15.0  :0.15.0, 2021-08-13, 365d
+    Release 0.16.0  :0.16.0, 2021-08-15, 365d
+    section Prebuilt Docker Available
+    Release 0.17.0  :0.17.0, 2021-10-14, 365d
+    Release 0.18.0  :0.18.0, 2021-10-31, 365d
+    Release 0.19.0  :0.19.0, 2021-12-18, 365d
+    Release 0.20.0  :0.20.0, 2021-12-21, 365d
+    Release 0.21.0  :0.21.0, 2022-01-24, 365d
+    Release 0.21.1  :0.21.1, 2022-01-25, 365d
+    Release 0.22.0  :0.22.0, 2022-02-21, 365d
+    Release 0.22.1  :0.22.1, 2022-02-23, 365d
+    Release 0.23.0  :0.23.0, 2022-04-09, 365d
+    Release 0.23.1  :0.23.1, 2022-05-05, 365d
+    Release 0.23.2  :0.23.2, 2022-05-05, 365d
+    Release 0.24.0  :0.24.0, 2022-05-17, 365d
+    Release 0.25.0  :0.25.0, 2022-07-08, 365d
+    Release 0.26.0  :0.26.0, 2022-08-04, 365d
+    latest (unstable) :latest, 2022-08-04, 2023-08-04
+    section Canonical Versions
+    Release v0      :v0, 2019-05-23, 2023-08-04
+```

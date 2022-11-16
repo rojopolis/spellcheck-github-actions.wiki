@@ -21,10 +21,10 @@ Exact versions during the beta (`0.X.X`) are expected to be available for 365 da
 - The canonical version `v1`, will always point to the latest release in the `1.X.X` series
 - `v2` to the latest stable release in the `2.X.X` series and so forth
 
-Canonical versions (`vX`) are expected to be available forever or as long as a release is deemed useful and cohesive. If and when several major versions become available (`X.0.0`), older releases might be announced to be EOL.
+Canonical versions (`vX`) are expected to be available forever or as long as a release is deemed useful and cohesive. If and when several major versions become available (`X.0.0`), older releases will be announced to be EOL.
 
-- Exact versions are made available via the GitHub marketplace and updates can be handled directly via [Dependabot](https://github.com/features/security), [Renovate](https://github.com/marketplace/renovate) or manually
-- Canonical versions are not explicitly made to the GitHub Marketplace and maintenance will be handled indirectly and automatically
+- Exact versions are made available via the GitHub marketplace and updates can be handled directly and automatically via [Dependabot](https://github.com/features/security), [Renovate](https://github.com/marketplace/renovate) or manually
+- Canonical versions are not explicitly made to the GitHub Marketplace and maintenance will be handled indirectly and automatically. By automatically, the updates are made due to the fact that the canonical versions are just tags and they always point to the latest release in their respective series
 
 Announcements will primarily be made in the [Discussion section](https://github.com/rojopolis/spellcheck-github-actions/discussions) of the repository.
 

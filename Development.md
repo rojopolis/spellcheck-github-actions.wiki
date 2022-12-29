@@ -12,4 +12,12 @@ When building on Apple silicon (M1), this additional parameter `--platform` has 
 docker build --platform linux/amd64 -t jonasbn/github-action-spellcheck:latest .
 ```
 
+If not specifying the parameter the architecture will be: `arm64`
+
+You can see the the architecture of your image like so:
+
+```bash
+$ docker image inspect <image id> |grep -i architecture
+```
+
 REF: [Blog post: "Create docker image on Apple Silicon M1 Mac"](https://lakhan.me/blog/create-docker-image-on-apple-silicon-m1-mac) by Lakhan Samani.

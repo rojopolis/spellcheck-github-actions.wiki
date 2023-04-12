@@ -8,7 +8,7 @@ Images are currently deleted manually. If you are using an older version, this m
 
 As noted the `latest` image is not regarded as _stable_, so relying on this image might cause other issues.
 
-Currently a sunset policy and schedule has not been put in place and deletion of older versions/images has not been scheduled as such. If this causes any issues please open an issue with the issue tracker. 
+Currently a sunset policy and schedule has not been put in place and deletion of older versions/images has not been scheduled as such. If this causes any issues please open an issue with the issue tracker.
 
 ## Sunset Policy
 

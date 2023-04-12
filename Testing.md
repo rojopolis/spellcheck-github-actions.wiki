@@ -39,4 +39,3 @@ Check the outcome:
 ```bash
 gh run list --workflow=spelling_action.yml
 ```
-

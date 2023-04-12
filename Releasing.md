@@ -23,7 +23,7 @@ docker tag jonasbn/github-action-spellcheck jonasbn/github-action-spellcheck:TAG
 
 ## Push
 
-```
+```shell
 docker push jonasbn/github-action-spellcheck:TAGNAME
 ```
 

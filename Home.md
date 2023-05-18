@@ -55,8 +55,8 @@ gantt
     Release 0.18.0  :0.18.0, 2021-10-31, 365d
     Release 0.19.0  :0.19.0, 2021-12-18, 365d
     Release 0.20.0  :0.20.0, 2021-12-21, 365d
-    section Prebuilt Docker Available
     Release 0.21.0  :0.21.0, 2022-01-24, 365d
+    section Prebuilt Docker Available
     Release 0.21.1  :0.21.1, 2022-01-25, 365d
     Release 0.22.0  :0.22.0, 2022-02-21, 365d
     Release 0.22.1  :0.22.1, 2022-02-23, 365d
@@ -70,8 +70,9 @@ gantt
     Release 0.28.0  :0.28.0, 2022-11-16, 365d
     Release 0.29.0  :0.29.0, 2022-12-29, 365d
     Release 0.30.0  :0.30.0, 2023-02-20, 365d
-    Release 0.30.0  :0.31.0, 2023-05-16, 365d
-    latest (unstable) :latest, 2023-05-16, 2023-05-16
+    Release 0.31.0  :0.31.0, 2023-05-16, 365d
+    Release 0.32.0  :0.32.0, 2023-05-18, 365d
+    latest (unstable) :latest, 2023-05-18, 2023-05-18
     section Canonical Versions
-    Release v0      :v0, 2020-06-05, 2024-05-16
+    Release v0      :v0, 2020-06-05, 2024-05-18
 ```

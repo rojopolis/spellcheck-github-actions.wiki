@@ -72,7 +72,8 @@ gantt
     Release 0.30.0  :0.30.0, 2023-02-20, 365d
     Release 0.31.0  :0.31.0, 2023-05-16, 365d
     Release 0.32.0  :0.32.0, 2023-05-18, 365d
-    latest (unstable) :latest, 2023-05-18, 2023-05-18
+    Release 0.33.0  :0.33.0, 2023-06-16, 365d
+    latest (unstable) :latest, 2023-06-16, 2023-06-16
     section Canonical Versions
-    Release v0      :v0, 2020-06-05, 2024-05-18
+    Release v0      :v0, 2020-06-05, 2024-06-16
 ```

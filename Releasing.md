@@ -6,6 +6,7 @@ Make sure:
 - [ ] The version pointed to in `action.yml` reflect the version to be released
 - [ ] The Docker image is build as `linux/amd64` (see [Development](https://github.com/rojopolis/spellcheck-github-actions/wiki/Development#building-the-docker-image-for-dockerhub))
 - [ ] The canonical version points to the latest release eg. `v0` points to `0.33.0` (See: [Versioning](https://github.com/rojopolis/spellcheck-github-actions/wiki/Versioning))
+- [ ] Move the canonical tag on the action (`rojopolis/spellcheck-github-actions@v0`)
 
 # Pushing the Docker image to DockerHub
 
@@ -54,3 +55,26 @@ jonasbn/github-action-spellcheck:0.9.0     sha256:746cf5f4279026848bee95681363d5
 # Publishing to the GitHub Marketplace
 
 The publishing process is completed using the release process on GitHub, so first you tag the repository and then you outline the release.
+
+# Moving the canonical tag
+
+Example is using `v0` (the only canonical version at the time of writing)
+
+Remove local tag
+
+```bash
+git tag -d v0  
+```
+
+Remove remote tag
+
+```bash
+git push origin --delete v0
+```
+
+Make new tag and push it to remote
+
+```bash
+git tag -a v0
+git push --tags
+```

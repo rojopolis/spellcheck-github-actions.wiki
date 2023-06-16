@@ -78,3 +78,7 @@ Make new tag and push it to remote
 git tag -a v0
 git push --tags
 ```
+
+## Resources and References
+
+- [StackOverflow: "How can I move a tag on a git branch to a different commit?"](https://stackoverflow.com/questions/8044583/how-can-i-move-a-tag-on-a-git-branch-to-a-different-commit)

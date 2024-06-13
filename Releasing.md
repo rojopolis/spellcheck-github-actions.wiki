@@ -5,7 +5,7 @@ Make sure:
 - [ ] The examples in `README.md` reflect the version to be released
 - [ ] The version pointed to in `action.yml` reflect the version to be released
 - [ ] The Docker image is build as `linux/amd64` (see [Development](https://github.com/rojopolis/spellcheck-github-actions/wiki/Development#building-the-docker-image-for-dockerhub))
-- [ ] The canonical version points to the latest release eg. `v0` points to `0.33.0` (See: [Versioning](https://github.com/rojopolis/spellcheck-github-actions/wiki/Versioning))
+- [ ] The canonical version points to the latest release eg. `v0` points to `0.X.0` (See: [Versioning](https://github.com/rojopolis/spellcheck-github-actions/wiki/Versioning))
 - [ ] Move the canonical tag on the action (`rojopolis/spellcheck-github-actions@v0`)
 
 # Pushing the Docker image to DockerHub

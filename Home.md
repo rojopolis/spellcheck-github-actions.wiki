@@ -30,7 +30,7 @@ Announcements will primarily be made in the [Discussion section](https://github.
 
 ```mermaid
 gantt
-    title Sunset Policy for Spellcheck GitHub Action
+    title Sunset Schedule for Spellcheck GitHub Action
     dateFormat  YYYY-MM-DD
     section Pre Docker Repository Use
     Release 0.1.0   :0.1.0, 2019-05-23, 1d

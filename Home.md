@@ -59,10 +59,10 @@ gantt
     Release 0.21.1  :0.21.1, 2022-01-25, 365d
     Release 0.22.0  :0.22.0, 2022-02-21, 365d
     Release 0.22.1  :0.22.1, 2022-02-23, 365d
-    section Prebuilt Docker In process of being sunsetted
     Release 0.23.0  :0.23.0, 2022-04-09, 365d
     Release 0.23.1  :0.23.1, 2022-05-05, 365d
     Release 0.23.2  :0.23.2, 2022-05-05, 365d
+    section Prebuilt Docker In process of being sunsetted
     Release 0.24.0  :0.24.0, 2022-05-17, 365d
     Release 0.25.0  :0.25.0, 2022-07-08, 365d
     Release 0.26.0  :0.26.0, 2022-08-04, 365d

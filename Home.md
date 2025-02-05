@@ -1,6 +1,8 @@
+# Hello
+
 Welcome to the spellcheck-github-actions wiki!
 
-# Support for older versions
+## Support for older versions
 
 The Docker image is served from DockerHub. As new images are released and uploaded, older images are showing a decline in use, indicated by lack of downloads/pulls.
 
@@ -10,7 +12,7 @@ As noted the `latest` image is not regarded as _stable_, so relying on this imag
 
 Currently a sunset policy and schedule has not been put in place and deletion of older versions/images has not been scheduled as such. If this causes any issues please open an issue with the issue tracker.
 
-## Sunset Policy
+### Sunset Policy
 
 - Exact versions (`X.X.X`) are available for 365 days
 - Canonical versions (`vX`) will be available _forever_

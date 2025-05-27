@@ -79,6 +79,40 @@ git tag -a v0
 git push --tags
 ```
 
+## The Build Script
+
+A build script has been implemented for the above process.
+
+See: `scripts/build.pl`
+
+This is the process diagram of the implementation
+
+```mermaid
+graph TD
+    A[Start Script] --> B{Check Arguments}
+    B -->|No Version| C[Die: Usage build.pl <version>]
+    B -->|Version Provided| D{Check Files}
+    D -->|No Dockerfile| E[Die: No Dockerfile found]
+    D -->|Dockerfile Exists| F{Check gh}
+    F -->|No gh| G[Die: No gh found]
+    F -->|gh Exists| H{Check action.yml}
+    H -->|No action.yml| I[Die: No action.yml found]
+    H -->|action.yml Exists| J{Check Version<br>in action.yml}
+    J -->|Version Mismatch| K[Die: Version in action.yml does not match]
+    J -->|Version Matches| L[Build Docker Images]
+    L --> M[Build Docker images for amd64 architecture]
+    M --> N[Push Docker images to DockerHub]
+    N --> O[Update v0 Tag]
+    O --> P[Delete existing tag v0 locally]
+    P --> Q[Delete existing tag v0 remotely]
+    Q --> R[Tagging also as v0]
+    R --> S[Pushing tags]
+    S --> T[Create GitHub Release]
+    T --> U[End Script]
+```
+
+
+
 ## Resources and References
 
 - [StackOverflow: "How can I move a tag on a git branch to a different commit?"](https://stackoverflow.com/questions/8044583/how-can-i-move-a-tag-on-a-git-branch-to-a-different-commit)

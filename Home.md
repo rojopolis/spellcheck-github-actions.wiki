@@ -17,7 +17,7 @@ Currently a sunset policy and schedule has not been put in place and deletion of
 - Exact versions (`X.X.X`) are available for 365 days
 - Canonical versions (`vX`) will be available _forever_
 
-Exact versions during the beta (`0.X.X`) are expected to be available for 365 days. When the first stable version is made (`1.0.0`), the 365 day time frame might be revisited, depending on the release cycles. Do note this GitHub Action is still in beta.
+Exact versions during the beta (`0.X.X`) are expected to be available for 365 days. With the first stable version (`1.0.0`), a formal support duration policy is yet to be clarified — currently using 365 days (1 year) as interim, pending review and formalization of the release cycles.
 
 - The canonical version `v0`, will always point to the latest beta release (`0.X.X`)
 - The canonical version `v1`, will always point to the latest release in the `1.X.X` series
@@ -117,7 +117,9 @@ gantt
     Release 0.69.0  :0.69.0, 2026-11-03, 365d
     Release 0.70.0  :0.70.0, 2026-11-22, 365d
     Release 0.71.0  :0.71.0, 2026-11-25, 365d
-    latest (unstable) :latest, 2026-11-25, 2026-11-25
+    Release 1.0.0   :1.0.0, 2026-11-25, 365d
+    latest (master) :latest, 2026-11-25, 2026-11-25
     section Canonical Versions
     Release v0      :v0, 2020-06-05, 2027-11-25
+    Release v1      :v1, 2026-11-25, 2030-11-25
 ```
